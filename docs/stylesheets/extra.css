@@ -1,0 +1,109 @@
+/* ============================================================
+   Google Slides responsive wrapper
+   ============================================================ */
+.slides-wrapper {
+  position: relative;
+  width: 100%;
+  padding-top: 56.25%; /* 16:9 */
+  margin: 1.5rem 0 2rem;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+.slides-wrapper iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* ============================================================
+   Content area — slightly wider for course pages
+   ============================================================ */
+.md-grid {
+  max-width: 1280px;
+}
+
+/* ============================================================
+   Custom admonition: objetivo
+   ============================================================ */
+:root {
+  --md-admonition-icon--objetivo: url("data:image/svg+xml;charset=utf-8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm1 17.93V18a1 1 0 0 0-2 0v1.93A8 8 0 0 1 4.07 13H6a1 1 0 0 0 0-2H4.07A8 8 0 0 1 11 4.07V6a1 1 0 0 0 2 0V4.07A8 8 0 0 1 19.93 11H18a1 1 0 0 0 0 2h1.93A8 8 0 0 1 13 19.93zM12 10a2 2 0 1 0 2 2 2 2 0 0 0-2-2z'/></svg>");
+}
+
+.md-typeset .admonition.objetivo,
+.md-typeset details.objetivo {
+  border-color: #4caf50;
+}
+
+.md-typeset .objetivo > .admonition-title,
+.md-typeset .objetivo > summary {
+  background-color: rgba(76, 175, 80, 0.1);
+}
+
+.md-typeset .objetivo > .admonition-title::before,
+.md-typeset .objetivo > summary::before {
+  background-color: #4caf50;
+  -webkit-mask-image: var(--md-admonition-icon--objetivo);
+          mask-image: var(--md-admonition-icon--objetivo);
+}
+
+/* ============================================================
+   Hero section on the home page
+   ============================================================ */
+.home-hero {
+  text-align: center;
+  padding: 3rem 1rem 2rem;
+}
+
+.home-hero h1 {
+  font-size: 2.4rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.home-hero .subtitle {
+  font-size: 1.2rem;
+  opacity: 0.75;
+  margin-bottom: 2rem;
+}
+
+.module-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.25rem;
+  margin: 2rem 0;
+}
+
+.module-card {
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 8px;
+  padding: 1.5rem 1.25rem;
+  text-decoration: none !important;
+  transition: box-shadow 0.2s, transform 0.2s;
+  display: block;
+}
+
+.module-card:hover {
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.12);
+  transform: translateY(-3px);
+}
+
+.module-card .icon {
+  font-size: 2rem;
+  margin-bottom: 0.6rem;
+}
+
+.module-card h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1rem;
+}
+
+.module-card p {
+  font-size: 0.85rem;
+  opacity: 0.75;
+  margin: 0;
+}
